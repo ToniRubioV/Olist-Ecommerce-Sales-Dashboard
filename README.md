@@ -45,7 +45,7 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ## 📷 Dashboard Preview
 
-*(Replace this text with the dashboard image below once uploaded.)*
+![Dashboard](dashboard.PNG)
 
 ---
 
