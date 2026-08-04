@@ -20,7 +20,7 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ---
 
-## 📈 Dashboard KPIs
+## Dashboard KPIs
 
 - Total Sales
 - Total Orders
