@@ -1,7 +1,7 @@
 
-# 📊 Olist Ecommerce Sales Dashboard
+# Olist Ecommerce Sales Dashboard
 
-## 📌 Project Overview
+## Project Overview
 
 This project consists of an interactive Business Intelligence dashboard developed in **Power BI** using the **Olist Brazilian eCommerce Dataset**.
 
@@ -9,7 +9,7 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ---
 
-## 🚀 Technologies Used
+## Technologies Used
 
 - Power BI
 - SQL
@@ -22,15 +22,15 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ## 📈 Dashboard KPIs
 
-- 💰 Total Sales
-- 📦 Total Orders
-- 👥 Total Customers
-- 💳 Average Ticket
-- 📊 Sales Trend
+- Total Sales
+- Total Orders
+- Total Customers
+- Average Ticket
+- Sales Trend
 
 ---
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 - Sales Trend Over Time
 - Total Orders by Status
@@ -43,13 +43,13 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ---
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
 ![Dashboard](dashboard.PNG)
 
 ---
 
-## 💡 Key Insights
+## Key Insights
 
 - Credit Card is the most used payment method.
 - São Paulo is the leading state in sales.
@@ -58,16 +58,16 @@ The objective is to analyze sales performance, customer distribution, payment me
 
 ---
 
-## 📁 Repository Contents
+## Repository Contents
 
-- 📄 Power BI Dashboard (.pbix)
-- 🖼 Dashboard Screenshot
-- 📝 SQL Queries
-- 📚 Project Documentation
+-  Power BI Dashboard (.pbix)
+- Dashboard Screenshot
+- SQL Queries
+- Project Documentation
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Antoni Rubio Vadell**
 
